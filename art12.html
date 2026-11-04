@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Art Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- КВІТИ НА ФОНІ -->
+    <div class="background-flowers">
+      <img src="images/flowers.png" class="flower flower-top-right" alt="" />
+      <img src="images/flowers.png" class="flower flower-middle-right" alt="" />
+      <img src="images/flowers.png" class="flower flower-bottom-left" alt="" />
+    </div>
+    <!-- ВЕРХНЄ МЕНЮ -->
+
+    <header class="header">
+      <nav class="navigation">
+        <a href="index.html" data-lang="gallery">Gallery</a>
+        <a href="stock.html" class="active" data-lang="stock">Stock</a>
+      </nav>
+
+      <!-- БОКОВЕ МЕНЮ -->
+
+      <div class="menu">
+        <input type="checkbox" id="menu-toggle" />
+
+        <label for="menu-toggle" class="menu-button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <div class="side-menu">
+          <label for="menu-toggle" class="close-menu"> × </label>
+
+          <p class="menu-title" data-lang="author">Author</p>
+
+          <p class="menu-text" data-lang="instagram">Instagram:</p>
+
+          <a href="https://www.instagram.com/ovr.crime?utm_source=ig_web_button_share_sheet&obrf=ZDNlZDc0MzIxNw==" class="instagram"> @ovr.crime </a>
+
+          <p class="language-title" data-lang="language">Change language</p>
+
+          <div class="languages">
+            <button type="button" onclick="changeLanguage('ua')">UA</button>
+
+            <button type="button" onclick="changeLanguage('en')">US</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- КНОПКА НАЗАД -->
+    <a href="index.html" class="back-button">
+      <span>←</span>
+      <span data-lang="back">Back</span>
+    </a>
+
+    <!-- СТОРІНКА КАРТИНИ -->
+
+    <main class="painting-page">
+      <div class="painting-container">
+        <img src="images/art12.PNG" alt="Sicilian oranges" class="painting-image" />
+
+        <h1 class="painting-title" data-lang="art12-title">Sicilian oranges</h1>
+
+        <div class="painting-description">
+          <p data-lang="art12-description">
+            Ця картина була написана влітку 2024 року. Вона передає атмосферу теплого сонячного дня та яскравого відчуття смаку апельсинів. 
+          </p>
+
+          <p>
+            <b data-lang="size">Розмір:</b>
+            25 × 25 <span data-lang="cm">cm</span>
+          </p>
+
+          <p>
+            <b data-lang="materials">Матеріали:</b>
+            <span data-lang="art12-materials">полотно, олійні фарби</span>
+          </p>
+
+          <p>
+            <b data-lang="price">Ціна:</b>
+            5600 <span data-lang="currency">UAH</span>
+          </p>
+        </div>
+
+        <p>
+          <b data-lang="year">Рік:</b>
+          2024
+        </p>
+      </div>
+    </main>
+    <script src="language.js"></script>
+  </body>
+</html>

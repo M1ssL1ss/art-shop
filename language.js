@@ -13,17 +13,27 @@ const translations = {
     cm: "cm",
     currency: "UAH",
 
-    "art1-title": "Summer",
-    "art1-description": "An original handmade painting.",
+    "art1-title": "Breakfast",
+    "art1-description": "The painting is hand-painted and conveys the atmosphere of a peaceful morning and a calm mood.",
     "art1-materials": "canvas, oil paints",
 
     "art2-title": "Summer",
     "art2-description": "An original handmade painting.",
     "art2-materials": "canvas, oil paints",
 
-    "art3-title": "Still Life",
+    "art3-title": "Lemons",
     "art3-description": "An original handmade painting.",
     "art3-materials": "canvas, oil paints",
+
+    "art12-title": "Sicilian oranges",
+    "art12-description":
+      "This painting was created in the summer of 2024. It captures the atmosphere of a warm, sunny day and the vivid sensation of the taste of oranges.",
+    "art12-materials": "canvas, oil paints",
+
+    "art9-title": "Fish in the Whirlpool",
+    "art9-description":
+      "This painting symbolizes inner peace and the feeling of not being alone.",
+    "art9-materials": "canvas, acrylic",
   },
 
   ua: {
@@ -40,8 +50,9 @@ const translations = {
     cm: "см",
     currency: "грн",
 
-    "art1-title": "Літо",
-    "art1-description": "Авторська картина, виконана вручну.",
+    "art1-title": "Breakfast",
+    "art1-description":
+      "Картина написана вручну, передає атмосферу спокійного ранку та спокійного настрою.",
     "art1-materials": "полотно, олійні фарби",
 
     "art2-title": "Літо",
@@ -51,6 +62,16 @@ const translations = {
     "art3-title": "Натюрморт",
     "art3-description": "Авторська картина, виконана вручну.",
     "art3-materials": "полотно, олійні фарби",
+
+    "art12-title": "Sicilian oranges",
+    "art12-description":
+      "Ця картина була написана влітку 2024 року. Вона передає атмосферу теплого сонячного дня та яскравого відчуття смаку апельсинів.",
+    "art12-materials": "полотно, олійні фарби",
+
+    "art9-title": "Fish in the Whirlpool",
+    "art9-description":
+      "Ця картина символізує душевний спокій та відчуття що ти не сам.",
+    "art9-materials": "полотно, акрил",
   },
 };
 
