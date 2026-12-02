@@ -45,6 +45,20 @@
           <span></span>
         </label>
 
+
+      <div class="header-actions">
+        <!-- КНОПКА КОШИКА -->
+        <button type="button" class="cart-trigger" onclick="openCart()" aria-label="Open cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span id="cart-badge" class="cart-badge">0</span>
+        </button>
+
+
+
+
         <div class="side-menu">
           <label for="menu-toggle" class="close-menu"> × </label>
 
@@ -71,7 +85,7 @@
     </header>
 
     <!-- КНОПКА НАЗАД -->
-    <a href="index.html" class="back-button">
+    <a href="stock.html" class="back-button">
       <span>←</span>
       <span data-lang="back">Back</span>
     </a>
@@ -110,8 +124,19 @@
           <b data-lang="year">Рік:</b>
           2026
         </p>
+
+        <button
+          type="button"
+          class="add-to-cart-btn painting-buy-btn"
+          data-add-to-cart="art12"
+          onclick="addToCart('art12')"
+        >
+          Add to cart
+        </button>
+
       </div>
     </main>
     <script src="language.js"></script>
+    <script src="cart.js"></script>
   </body>
 </html>

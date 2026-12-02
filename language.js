@@ -5,6 +5,7 @@ const translations = {
     author: "Author",
     instagram: "Instagram:",
     language: "Change language",
+    back: "Back",
 
     size: "Size:",
     materials: "Materials:",
@@ -13,8 +14,24 @@ const translations = {
     cm: "cm",
     currency: "UAH",
 
+    // Кошик
+    "add-to-cart": "Add to cart",
+    "in-cart": "In cart ✓",
+    "toast-added": "Painting added to cart",
+    "cart-title": "Your Cart",
+    "cart-total": "Total:",
+    "cart-empty": "Your cart is currently empty.",
+    "go-to-stock": "Explore available works",
+    "placeholder-name": "Your Name",
+    "placeholder-contact": "Instagram / Telegram / Phone",
+    "checkout-btn": "Request Order",
+    "order-success-title": "Thank you for your request!",
+    "order-success-text": "I will reach out to you soon via",
+    remove: "Remove",
+
     "art1-title": "Breakfast",
-    "art1-description": "The painting is hand-painted and conveys the atmosphere of a peaceful morning and a calm mood.",
+    "art1-description":
+      "The painting is hand-painted and conveys the atmosphere of a peaceful morning and a calm mood.",
     "art1-materials": "canvas, oil paints",
 
     "art2-title": "Summer",
@@ -42,6 +59,7 @@ const translations = {
     author: "Автор",
     instagram: "Instagram:",
     language: "Змінити мову",
+    back: "Назад",
 
     size: "Розмір:",
     materials: "Матеріали:",
@@ -49,6 +67,21 @@ const translations = {
     year: "Рік:",
     cm: "см",
     currency: "грн",
+
+    // Кошик
+    "add-to-cart": "Додати в кошик",
+    "in-cart": "У кошику ✓",
+    "toast-added": "Картину додано до кошика",
+    "cart-title": "Кошик",
+    "cart-total": "Разом:",
+    "cart-empty": "Ваш кошик поки порожній.",
+    "go-to-stock": "Переглянути роботи в наявності",
+    "placeholder-name": "Ваше ім'я",
+    "placeholder-contact": "Instagram / Telegram / Телефон",
+    "checkout-btn": "Оформити замовлення",
+    "order-success-title": "Дякую за замовлення!",
+    "order-success-text": "Я зв'яжуся з вами найближчим часом за контактом",
+    remove: "Видалити",
 
     "art1-title": "Breakfast",
     "art1-description":
@@ -89,6 +122,9 @@ function changeLanguage(language) {
       element.textContent = translations[language][key];
     }
   });
+  if (typeof updateCartUI === "function") {
+    updateCartUI();
+  }
 }
 
 /* ПРИ КОЖНОМУ ВІДКРИТТІ НОВОЇ СТОРІНКИ */

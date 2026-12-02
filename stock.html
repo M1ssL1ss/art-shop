@@ -55,6 +55,18 @@
         <a href="stock.html" class="active" data-lang="stock"> Stock </a>
       </nav>
 
+
+      <div class="header-actions">
+        <!-- КНОПКА КОШИКА -->
+        <button type="button" class="cart-trigger" onclick="openCart()" aria-label="Open cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span id="cart-badge" class="cart-badge">0</span>
+        </button>
+
+
       <!-- ================================= -->
       <!--           МЕНЮ ☰                 -->
       <!-- ================================= -->
@@ -109,45 +121,75 @@
     <main class="gallery-scroll">
       <div class="gallery">
         <!-- ===== КАРТИНА 1 ===== -->
-        <a href="art1.html" class="art-card">
-          <img src="images/art1.JPG" alt="Breakfast" />
+        <div class="art-card stock-card">
+          <a href="art1.html" class="art-card-link">
+            <img src="images/art1.JPG" alt="Breakfast" />
+            <p data-lang="art1-title">Breakfast</p>
+          </a>
+          <span class="stock-price">2900 <span data-lang="currency">UAH</span></span>
+          <button
+            type="button"
+            class="add-to-cart-btn"
+            data-add-to-cart="art1"
+            onclick="addToCart('art1')"
+          >
+            Add to cart
+          </button>
+        </div>
 
-          <p data-lang="art1-title">Breakfast</p>
-        </a>
+        <!-- ===== КАРТИНА 9 ===== -->
+        <div class="art-card stock-card">
+          <a href="art9.html" class="art-card-link">
+            <img src="images/art9.JPG" alt="Fish in the Whirlpool" />
+            <p data-lang="art9-title">Fish in the Whirlpool</p>
+          </a>
+          <span class="stock-price">3100 <span data-lang="currency">UAH</span></span>
+          <button
+            type="button"
+            class="add-to-cart-btn"
+            data-add-to-cart="art9"
+            onclick="addToCart('art9')"
+          >
+            Add to cart
+          </button>
+        </div>
 
-        <!-- ===== КАРТИНА 2 ===== -->
-
-        <a href="art9.html" class="art-card">
-          <img src="images/art9.JPG" alt="Fish in the Whirlpool" />
-
-          <p data-lang="art9-title">Fish in the Whirlpool</p>
-        </a>
-
-        <!-- ===== КАРТИНА 3 ===== -->
-
-        <a href="art6.html" class="art-card">
-          <img src="images/art6.PNG" alt="Lemons" />
-
-          <p data-lang="art6-title">Lemons</p>
-        </a>
-
-
-
-
+        <!-- ===== КАРТИНА 6 ===== -->
+        <div class="art-card stock-card">
+          <a href="art6.html" class="art-card-link">
+            <img src="images/art6.PNG" alt="Lemons" />
+            <p data-lang="art6-title">Lemons</p>
+          </a>
+          <span class="stock-price">3500 <span data-lang="currency">UAH</span></span>
+          <button
+            type="button"
+            class="add-to-cart-btn"
+            data-add-to-cart="art6"
+            onclick="addToCart('art6')"
+          >
+            Add to cart
+          </button>
+        </div>
 
         <!-- ===== КАРТИНА 12 ===== -->
-
-        <a href="art12.html" class="art-card">
-          <img src="images/art12.PNG" alt="Sicilian oranges" />
-
-          <p data-lang="art12-title">Sicilian oranges</p>
-        </a>
-        <!-- =================================
-                 НАСТУПНІ КАРТИНИ БУДЕМО
-                 ДОДАВАТИ СЮДИ
-                 ================================= -->
+        <div class="art-card stock-card">
+          <a href="art12.html" class="art-card-link">
+            <img src="images/art12.PNG" alt="Sicilian oranges" />
+            <p data-lang="art12-title">Sicilian oranges</p>
+          </a>
+          <span class="stock-price">5600 <span data-lang="currency">UAH</span></span>
+          <button
+            type="button"
+            class="add-to-cart-btn"
+            data-add-to-cart="art12"
+            onclick="addToCart('art12')"
+          >
+            Add to cart
+          </button>
+        </div>
       </div>
     </main>
     <script src="language.js"></script>
+    <script src="cart.js"></script>
   </body>
 </html>

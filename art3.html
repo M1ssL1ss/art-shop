@@ -39,6 +39,18 @@
       <div class="menu">
         <input type="checkbox" id="menu-toggle" />
 
+
+      <div class="header-actions">
+        <!-- КНОПКА КОШИКА -->
+        <button type="button" class="cart-trigger" onclick="openCart()" aria-label="Open cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span id="cart-badge" class="cart-badge">0</span>
+        </button>
+
+
         <label for="menu-toggle" class="menu-button">
           <span></span>
           <span></span>
@@ -102,5 +114,6 @@
       </div>
     </main>
     <script src="language.js"></script>
+    <script src="cart.js"></script>
   </body>
 </html>
